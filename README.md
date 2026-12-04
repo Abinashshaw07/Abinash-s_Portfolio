@@ -1,2 +1,1 @@
-Well! BALAJI PRODUCTS is a firm own by my father and I would love to take it to the next level.
-The programs written is a web page in which I have tried to find the 'N' th Prime Number.Please do share my profile if you like it!!
+Hello everyone!Welcome to CODATHON.My name is Abinash Shaw and this is my first website that I have tried to make with utter dedication.In the coding I have tried to create a website for readers about how to create and run programs using HTML,CSS and JAVASCRIPT.Any revision that I need to make is highly welcome.
